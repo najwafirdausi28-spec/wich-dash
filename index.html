@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Witch Dash - Fisika Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <header>
+      <h1>🧙‍♀️ Witch Dash - Fisika Edition</h1>
+      <div id="hud">
+        <div id="score">Score: 0</div>
+        <div id="best">Best: 0</div>
+      </div>
+    </header>
+
+    <div id="canvas-container">
+      <canvas id="game"></canvas>
+
+      <!-- Overlay saat game belum mulai / selesai -->
+      <div id="overlay" class="hidden">
+        <div id="overlay-content">
+          <h2 id="overlay-title">Witch Dash</h2>
+          <p id="overlay-msg">Klik atau tekan <b>Space</b> untuk melompat.</p>
+          <button id="start-btn">Mulai</button>
+          <button id="restart-btn" class="hidden">Main Lagi</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel Fisika -->
+    <section id="physics-panel">
+      <h3>📘 Data Fisika</h3>
+      <p>Kecepatan Vertikal (v): <span id="velocity">0</span> m/s</p>
+      <p>Energi Potensial (Ep): <span id="ep">0</span> J</p>
+      <p>Energi Kinetik (Ek): <span id="ek">0</span> J</p>
+      <p>Gravitasi (g): <span id="gravity">9.8</span> m/s²</p>
+    </section>
+
+    <footer>
+      <small>Kontrol: Space / Arrow Up / Klik / Tap | Tekan <b>P</b> untuk Pause</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
